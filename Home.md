@@ -1,0 +1,3 @@
+Welcome to the DaleWare.Web.UI.Controls wiki!
+
+This is a public port of code which was originally published as part of a tutorial on [The Dale Hawthorne Effect -- A Double Listbox Implementation](http://thedalehawthorneeffect.blogspot.com/2009/06/aspnet-double-listbox-control.html). It is a set of controls that was originally done in ASP.NET 2.0 for ASP.NET WebForms. Some of these may still be useful for someone who is maintaining an older ASP.NET WebForms site. Naturally, since the recommendation is that new development should be done in ASP.NET MVC, don't attempt to use these in ASP.NET MVC. If you, however, are looking for a starting point with some HTML and JavaScript to implement these kinds of controls, you are very welcome to start here.
